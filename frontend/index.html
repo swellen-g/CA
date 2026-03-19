@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Payments Hub - Conversational Analytics</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <meta name="description" content="Conversational Analytics Chatbot powered by Gemini. Query your data in natural language.">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">💳</span>
+                <span class="logo-text">GlobalPay Hub</span>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" id="btn-chat">
+                    <span class="icon">💬</span> Chat
+                </button>
+                <button class="nav-item" id="btn-history">
+                    <span class="icon">📜</span> History
+                </button>
+                <button class="nav-item" id="btn-settings">
+                    <span class="icon">⚙️</span> Settings
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <span class="status-indicator connected"></span>
+                <span class="status-text">Connected</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Payments Analytics Hub</h1>
+                <p class="subtitle">Ask questions about your transactions in natural language</p>
+            </header>
+
+            <section class="chat-section">
+                <div class="chat-container" id="chat-container">
+                    <!-- Messages will be injected here -->
+                    <div class="message bot-message">
+                        <div class="avatar">🤖</div>
+                        <div class="message-content">
+                            <p>Hello! I am your Global Payments assistant. Ask me questions about your transactions, sales, or trends.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <input type="text" id="chat-input" placeholder="Type a message or ask 'Show me sales trends'..." autocomplete="off">
+                        <button id="send-btn" class="send-button">
+                            <span class="send-icon">➔</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
